@@ -1,0 +1,26 @@
+# Track only the reviewed source files and documentation listed here.
+# Review new files and add each intended path explicitly before staging.
+*
+!/.gitattributes
+!/.gitignore
+!/CITATION.cff
+!/README.md
+!/requirements.txt
+
+!/R/
+!/R/charge.R
+
+!/application/
+!/application/README.md
+!/application/demo.R
+!/application/fit.R
+!/application/plot.R
+!/application/run.R
+
+!/simulation/
+!/simulation/README.md
+!/simulation/model.R
+!/simulation/plot.py
+!/simulation/run.R
+!/simulation/summarize.R
+!/simulation/worker.R
